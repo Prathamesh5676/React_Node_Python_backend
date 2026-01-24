@@ -18,7 +18,7 @@ function App() {
 
     try {
       const res = await fetch(
-        `http://localhost:5000/api/dog/${dogBreed}`
+        `https://react-node-python-backend-1.onrender.com/api/dog/${dogBreed}`
       );
       const result = await res.json();
 
@@ -39,7 +39,7 @@ function App() {
 
     try {
       const res = await fetch(
-        `http://localhost:8000/api/cat/${catBreed}`
+        `https://react-node-python-backend.onrender.com/api/cat/${catBreed}`
       );
       const result = await res.json();
 
