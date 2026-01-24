@@ -13,10 +13,11 @@ def get_cat_by_breed(breed):
     headers = {
         "x-api-key": CAT_API_KEY
     }
-
+    
+breed_id = BREED_NAME_TO_ID.get(breed.lower(), breed.lower())
     params = {
         "limit": 3,
-        "breed_ids": breed
+        "breed_ids": breed_id
     }
 
     response = requests.get(CAT_API_URL, headers=headers, params=params)
