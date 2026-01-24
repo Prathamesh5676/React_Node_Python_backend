@@ -25,4 +25,4 @@ A full-stack application built to test and verify **Node.js and Python backends*
 This project is created to compare and validate multiple backend implementations using a unified frontend.
 
 ## Demo Screenshots
-![App Demo](assets/demo1.png)
+![App Demo](demo1.png)
