@@ -13,7 +13,14 @@ def get_cat_by_breed(breed):
     headers = {
         "x-api-key": CAT_API_KEY
     }
-    
+
+BREED_NAME_TO_ID = {
+    "bengal": "beng",
+    "persian": "pers",
+    "siamese": "siam",
+    "abyssinian": "abys",
+    "ragdoll": "ragd"
+}
 breed_id = BREED_NAME_TO_ID.get(breed.lower(), breed.lower())
     params = {
         "limit": 3,
