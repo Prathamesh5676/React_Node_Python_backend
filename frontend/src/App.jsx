@@ -18,7 +18,7 @@ function App() {
 
     try {
       const res = await fetch(
-        `https://react-node-python-backend-1.onrender.com/api/dog/${dogBreed}`
+         `${import.meta.env.VITE_NODE_API}/api/dog/${dogBreed}`
       );
       const result = await res.json();
 
@@ -39,7 +39,7 @@ function App() {
 
     try {
       const res = await fetch(
-        `https://react-node-python-backend.onrender.com/api/cat/${catBreed}`
+        `${import.meta.env.VITE_FLASK_API}/api/cat/${catBreed}`
       );
       const result = await res.json();
 
